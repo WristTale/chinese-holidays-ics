@@ -1,0 +1,884 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WristTale//Huangli Almanac Calendar 2027//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 中国大陆放假调休与二十四节气（腕上老
+ 黄历）
+X-WR-CALDESC:依据国务院办公厅国办发明电〔2026〕10号及香
+ 港天文台逐日核验；每日事件均附 huangli.wristtale.com 详
+ 情链接。
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270101@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:【休】元旦
+DESCRIPTION:元旦（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-01-01\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-01-01
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270102@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:【休】元旦
+DESCRIPTION:元旦（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-01-02\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-01-02
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270103@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:【休】元旦
+DESCRIPTION:元旦（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-01-03\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-01-03
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-workday-20270131@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:【班】春节补班
+DESCRIPTION:春节补班（调休补班日）\n\n查看 2027 完整放假
+ 与调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄
+ 历宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-0
+ 1-31\n日历订阅来源（腕上老黄历）：https://huangli.wristtale
+ .com/subscribe
+URL:https://huangli.wristtale.com/day/2027-01-31
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270205@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-05\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270206@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-06\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270207@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-07\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270208@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-08\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270209@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-09\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-09
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270210@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-10\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-10
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270211@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-11\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-11
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270212@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-12\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-12
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270213@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:【休】春节
+DESCRIPTION:春节（法定节假日）\n\n查看 2027 完整放假与调
+ 休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历宜
+ 忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-02-13\n
+ 日历订阅来源（腕上老黄历）：https://huangli.wristtale.com/s
+ ubscribe
+URL:https://huangli.wristtale.com/day/2027-02-13
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-workday-20270214@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:【班】春节补班
+DESCRIPTION:春节补班（调休补班日）\n\n查看 2027 完整放假
+ 与调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄
+ 历宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-0
+ 2-14\n日历订阅来源（腕上老黄历）：https://huangli.wristtale
+ .com/subscribe
+URL:https://huangli.wristtale.com/day/2027-02-14
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270403@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:【休】清明节
+DESCRIPTION:清明节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-04-0
+ 3\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-04-03
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270404@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:【休】清明节
+DESCRIPTION:清明节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-04-0
+ 4\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-04-04
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270405@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:【休】清明节
+DESCRIPTION:清明节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-04-0
+ 5\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-04-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270501@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:【休】劳动节
+DESCRIPTION:劳动节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-05-0
+ 1\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-01
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270502@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:【休】劳动节
+DESCRIPTION:劳动节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-05-0
+ 2\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-02
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270503@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:【休】劳动节
+DESCRIPTION:劳动节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-05-0
+ 3\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-03
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270504@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:【休】劳动节
+DESCRIPTION:劳动节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-05-0
+ 4\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-04
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270505@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:【休】劳动节
+DESCRIPTION:劳动节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-05-0
+ 5\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-workday-20270508@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:【班】劳动节补班
+DESCRIPTION:劳动节补班（调休补班日）\n\n查看 2027 完整放
+ 假与调休表：https://huangli.wristtale.com/holidays/2027\n当日老
+ 黄历宜忌与十二时辰吉时：https://huangli.wristtale.com/day/202
+ 7-05-08\n日历订阅来源（腕上老黄历）：https://huangli.wristt
+ ale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270609@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:【休】端午节
+DESCRIPTION:端午节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-06-0
+ 9\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-06-09
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20270915@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:【休】中秋节
+DESCRIPTION:中秋节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-09-1
+ 5\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-09-15
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-workday-20270926@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:【班】国庆补班
+DESCRIPTION:国庆补班（调休补班日）\n\n查看 2027 完整放假
+ 与调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄
+ 历宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-0
+ 9-26\n日历订阅来源（腕上老黄历）：https://huangli.wristtale
+ .com/subscribe
+URL:https://huangli.wristtale.com/day/2027-09-26
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20271001@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:【休】国庆节
+DESCRIPTION:国庆节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-10-0
+ 1\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-01
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20271002@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:【休】国庆节
+DESCRIPTION:国庆节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-10-0
+ 2\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-02
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20271003@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:【休】国庆节
+DESCRIPTION:国庆节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-10-0
+ 3\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-03
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20271004@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:【休】国庆节
+DESCRIPTION:国庆节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-10-0
+ 4\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-04
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20271005@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:【休】国庆节
+DESCRIPTION:国庆节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-10-0
+ 5\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20271006@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:【休】国庆节
+DESCRIPTION:国庆节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-10-0
+ 6\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-holiday-20271007@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:【休】国庆节
+DESCRIPTION:国庆节（法定节假日）\n\n查看 2027 完整放假与
+ 调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄历
+ 宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-10-0
+ 7\n日历订阅来源（腕上老黄历）：https://huangli.wristtale.co
+ m/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-workday-20271009@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:【班】国庆补班
+DESCRIPTION:国庆补班（调休补班日）\n\n查看 2027 完整放假
+ 与调休表：https://huangli.wristtale.com/holidays/2027\n当日老黄
+ 历宜忌与十二时辰吉时：https://huangli.wristtale.com/day/2027-1
+ 0-09\n日历订阅来源（腕上老黄历）：https://huangli.wristtale
+ .com/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-09
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270105@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:节气：小寒（22:09）
+DESCRIPTION:2027 年二十四节气「小寒」，精确交节时刻 2027-
+ 01-05 22:09（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-01-05\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-01-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270120@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:节气：大寒（15:29）
+DESCRIPTION:2027 年二十四节气「大寒」，精确交节时刻 2027-
+ 01-20 15:29（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-01-20\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-01-20
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270204@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:节气：立春（09:46）
+DESCRIPTION:2027 年二十四节气「立春」，精确交节时刻 2027-
+ 02-04 09:46（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-02-04\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-02-04
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270219@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:节气：雨水（05:33）
+DESCRIPTION:2027 年二十四节气「雨水」，精确交节时刻 2027-
+ 02-19 05:33（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-02-19\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-02-19
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270306@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:节气：惊蛰（03:39）
+DESCRIPTION:2027 年二十四节气「惊蛰」，精确交节时刻 2027-
+ 03-06 03:39（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-03-06\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-03-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270321@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:节气：春分（04:24）
+DESCRIPTION:2027 年二十四节气「春分」，精确交节时刻 2027-
+ 03-21 04:24（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-03-21\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-03-21
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270405@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:节气：清明（08:17）
+DESCRIPTION:2027 年二十四节气「清明」，精确交节时刻 2027-
+ 04-05 08:17（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-04-05\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-04-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270420@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:节气：谷雨（15:17）
+DESCRIPTION:2027 年二十四节气「谷雨」，精确交节时刻 2027-
+ 04-20 15:17（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-04-20\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-04-20
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270506@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:节气：立夏（01:25）
+DESCRIPTION:2027 年二十四节气「立夏」，精确交节时刻 2027-
+ 05-06 01:25（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-05-06\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270521@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:节气：小满（14:18）
+DESCRIPTION:2027 年二十四节气「小满」，精确交节时刻 2027-
+ 05-21 14:18（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-05-21\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-05-21
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270606@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:节气：芒种（05:25）
+DESCRIPTION:2027 年二十四节气「芒种」，精确交节时刻 2027-
+ 06-06 05:25（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-06-06\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-06-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270621@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:节气：夏至（22:10）
+DESCRIPTION:2027 年二十四节气「夏至」，精确交节时刻 2027-
+ 06-21 22:10（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-06-21\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-06-21
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270707@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:节气：小暑（15:37）
+DESCRIPTION:2027 年二十四节气「小暑」，精确交节时刻 2027-
+ 07-07 15:37（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-07-07\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-07-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270723@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:节气：大暑（09:04）
+DESCRIPTION:2027 年二十四节气「大暑」，精确交节时刻 2027-
+ 07-23 09:04（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-07-23\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-07-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270808@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:节气：立秋（01:26）
+DESCRIPTION:2027 年二十四节气「立秋」，精确交节时刻 2027-
+ 08-08 01:26（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-08-08\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-08-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270823@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:节气：处暑（16:14）
+DESCRIPTION:2027 年二十四节气「处暑」，精确交节时刻 2027-
+ 08-23 16:14（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-08-23\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-08-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270908@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:节气：白露（04:28）
+DESCRIPTION:2027 年二十四节气「白露」，精确交节时刻 2027-
+ 09-08 04:28（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-09-08\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-09-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20270923@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:节气：秋分（14:01）
+DESCRIPTION:2027 年二十四节气「秋分」，精确交节时刻 2027-
+ 09-23 14:01（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-09-23\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-09-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20271008@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:节气：寒露（20:17）
+DESCRIPTION:2027 年二十四节气「寒露」，精确交节时刻 2027-
+ 10-08 20:17（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-10-08\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20271023@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:节气：霜降（23:32）
+DESCRIPTION:2027 年二十四节气「霜降」，精确交节时刻 2027-
+ 10-23 23:32（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-10-23\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-10-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20271107@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:节气：立冬（23:38）
+DESCRIPTION:2027 年二十四节气「立冬」，精确交节时刻 2027-
+ 11-07 23:38（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-11-07\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-11-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20271122@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:节气：小雪（21:16）
+DESCRIPTION:2027 年二十四节气「小雪」，精确交节时刻 2027-
+ 11-22 21:16（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-11-22\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-11-22
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20271207@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:节气：大雪（16:37）
+DESCRIPTION:2027 年二十四节气「大雪」，精确交节时刻 2027-
+ 12-07 16:37（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-12-07\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-12-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-cn-term-20271222@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:节气：冬至（10:42）
+DESCRIPTION:2027 年二十四节气「冬至」，精确交节时刻 2027-
+ 12-22 10:42（北京时间）。\n\n当日老黄历宜忌与吉时：http
+ s://huangli.wristtale.com/day/2027-12-22\n2027 二十四节气总表：ht
+ tps://huangli.wristtale.com/solar-terms/2027\n日历订阅管理：https:
+ //huangli.wristtale.com/subscribe
+URL:https://huangli.wristtale.com/day/2027-12-22
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

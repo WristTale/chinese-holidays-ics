@@ -1,0 +1,734 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WristTale//Huangli Almanac Calendar 2027//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 台灣行事曆國定假日與二十四節氣（民國 1
+ 16 年 · 腕上老黃曆）
+X-WR-CALDESC:依據行政院人事行政總處 116 年辦公日曆表（
+ 全年 0 補班）與香港天文台逐日核驗；含 huangli.wristtale.
+ com 每日農民曆連結。
+X-WR-TIMEZONE:Asia/Shanghai
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270101@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:【休】開國紀念日
+DESCRIPTION:開國紀念日（法定假日／補假）\n\n查看 2027 完
+ 整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holid
+ ays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli
+ .wristtale.com/zh-hant/day/2027-01-01\n日曆訂閱來源（腕上老黃
+ 曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-01-01
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270204@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:【休】小年夜
+DESCRIPTION:小年夜（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-02-04\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-04
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270205@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:【休】農曆除夕
+DESCRIPTION:農曆除夕（法定假日／補假）\n\n查看 2027 完整
+ 行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays
+ /tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wr
+ isttale.com/zh-hant/day/2027-02-05\n日曆訂閱來源（腕上老黃曆
+ ）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270206@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:【休】春節
+DESCRIPTION:春節（法定假日／補假）\n\n查看 2027 完整行事
+ 曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw-20
+ 27\n當日農民曆宜忌與十二時辰吉時：https://huangli.wristtal
+ e.com/zh-hant/day/2027-02-06\n日曆訂閱來源（腕上老黃曆）：h
+ ttps://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270207@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:【休】春節
+DESCRIPTION:春節（法定假日／補假）\n\n查看 2027 完整行事
+ 曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw-20
+ 27\n當日農民曆宜忌與十二時辰吉時：https://huangli.wristtal
+ e.com/zh-hant/day/2027-02-07\n日曆訂閱來源（腕上老黃曆）：h
+ ttps://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270208@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:【休】春節
+DESCRIPTION:春節（法定假日／補假）\n\n查看 2027 完整行事
+ 曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw-20
+ 27\n當日農民曆宜忌與十二時辰吉時：https://huangli.wristtal
+ e.com/zh-hant/day/2027-02-08\n日曆訂閱來源（腕上老黃曆）：h
+ ttps://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270209@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:【休】春節補假
+DESCRIPTION:春節補假（法定假日／補假）\n\n查看 2027 完整
+ 行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays
+ /tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wr
+ isttale.com/zh-hant/day/2027-02-09\n日曆訂閱來源（腕上老黃曆
+ ）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-09
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270210@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:【休】春節補假
+DESCRIPTION:春節補假（法定假日／補假）\n\n查看 2027 完整
+ 行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays
+ /tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wr
+ isttale.com/zh-hant/day/2027-02-10\n日曆訂閱來源（腕上老黃曆
+ ）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-10
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270228@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:【休】和平紀念日
+DESCRIPTION:和平紀念日（法定假日／補假）\n\n查看 2027 完
+ 整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holid
+ ays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli
+ .wristtale.com/zh-hant/day/2027-02-28\n日曆訂閱來源（腕上老黃
+ 曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-28
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270301@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:【休】和平紀念日補假
+DESCRIPTION:和平紀念日補假（法定假日／補假）\n\n查看 202
+ 7 完整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/
+ holidays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://hu
+ angli.wristtale.com/zh-hant/day/2027-03-01\n日曆訂閱來源（腕上
+ 老黃曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-03-01
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270404@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:【休】兒童節
+DESCRIPTION:兒童節（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-04-04\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-04-04
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270405@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:【休】清明節
+DESCRIPTION:清明節（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-04-05\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-04-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270406@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:【休】清明節補假
+DESCRIPTION:清明節補假（法定假日／補假）\n\n查看 2027 完
+ 整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holid
+ ays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli
+ .wristtale.com/zh-hant/day/2027-04-06\n日曆訂閱來源（腕上老黃
+ 曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-04-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270430@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:【休】勞動節補假
+DESCRIPTION:勞動節補假（法定假日／補假）\n\n查看 2027 完
+ 整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holid
+ ays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli
+ .wristtale.com/zh-hant/day/2027-04-30\n日曆訂閱來源（腕上老黃
+ 曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-04-30
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270501@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:【休】勞動節
+DESCRIPTION:勞動節（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-05-01\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-05-01
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270609@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:【休】端午節
+DESCRIPTION:端午節（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-06-09\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-06-09
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270915@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:【休】中秋節
+DESCRIPTION:中秋節（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-09-15\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-09-15
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20270928@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:【休】教師節
+DESCRIPTION:教師節（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-09-28\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-09-28
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20271010@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:【休】國慶日
+DESCRIPTION:國慶日（法定假日／補假）\n\n查看 2027 完整行
+ 事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holidays/tw
+ -2027\n當日農民曆宜忌與十二時辰吉時：https://huangli.wrist
+ tale.com/zh-hant/day/2027-10-10\n日曆訂閱來源（腕上老黃曆）
+ ：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-10-10
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20271011@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:【休】國慶日補假
+DESCRIPTION:國慶日補假（法定假日／補假）\n\n查看 2027 完
+ 整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holid
+ ays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli
+ .wristtale.com/zh-hant/day/2027-10-11\n日曆訂閱來源（腕上老黃
+ 曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-10-11
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20271025@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:【休】臺灣光復節
+DESCRIPTION:臺灣光復節（法定假日／補假）\n\n查看 2027 完
+ 整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holid
+ ays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli
+ .wristtale.com/zh-hant/day/2027-10-25\n日曆訂閱來源（腕上老黃
+ 曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-10-25
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20271224@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:【休】行憲紀念日補假
+DESCRIPTION:行憲紀念日補假（法定假日／補假）\n\n查看 202
+ 7 完整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/
+ holidays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://hu
+ angli.wristtale.com/zh-hant/day/2027-12-24\n日曆訂閱來源（腕上
+ 老黃曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-12-24
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20271225@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:【休】行憲紀念日
+DESCRIPTION:行憲紀念日（法定假日／補假）\n\n查看 2027 完
+ 整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/holid
+ ays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://huangli
+ .wristtale.com/zh-hant/day/2027-12-25\n日曆訂閱來源（腕上老黃
+ 曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-12-25
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-holiday-20271231@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:【休】開國紀念日補假
+DESCRIPTION:開國紀念日補假（法定假日／補假）\n\n查看 202
+ 7 完整行事曆與連假攻略：https://huangli.wristtale.com/zh-hant/
+ holidays/tw-2027\n當日農民曆宜忌與十二時辰吉時：https://hu
+ angli.wristtale.com/zh-hant/day/2027-12-31\n日曆訂閱來源（腕上
+ 老黃曆）：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-12-31
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270105@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:節氣：小寒（22:09）
+DESCRIPTION:2027 年二十四節氣「小寒」，精確交節時刻 2027-
+ 01-05 22:09（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-01-05\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-01-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270120@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:節氣：大寒（15:29）
+DESCRIPTION:2027 年二十四節氣「大寒」，精確交節時刻 2027-
+ 01-20 15:29（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-01-20\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-01-20
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270204@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:節氣：立春（09:46）
+DESCRIPTION:2027 年二十四節氣「立春」，精確交節時刻 2027-
+ 02-04 09:46（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-02-04\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-04
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270219@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:節氣：雨水（05:33）
+DESCRIPTION:2027 年二十四節氣「雨水」，精確交節時刻 2027-
+ 02-19 05:33（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-02-19\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-02-19
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270306@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:節氣：驚蟄（03:39）
+DESCRIPTION:2027 年二十四節氣「驚蟄」，精確交節時刻 2027-
+ 03-06 03:39（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-03-06\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-03-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270321@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:節氣：春分（04:24）
+DESCRIPTION:2027 年二十四節氣「春分」，精確交節時刻 2027-
+ 03-21 04:24（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-03-21\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-03-21
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270405@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:節氣：清明（08:17）
+DESCRIPTION:2027 年二十四節氣「清明」，精確交節時刻 2027-
+ 04-05 08:17（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-04-05\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-04-05
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270420@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:節氣：穀雨（15:17）
+DESCRIPTION:2027 年二十四節氣「穀雨」，精確交節時刻 2027-
+ 04-20 15:17（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-04-20\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-04-20
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270506@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:節氣：立夏（01:25）
+DESCRIPTION:2027 年二十四節氣「立夏」，精確交節時刻 2027-
+ 05-06 01:25（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-05-06\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-05-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270521@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:節氣：小滿（14:18）
+DESCRIPTION:2027 年二十四節氣「小滿」，精確交節時刻 2027-
+ 05-21 14:18（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-05-21\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-05-21
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270606@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:節氣：芒種（05:25）
+DESCRIPTION:2027 年二十四節氣「芒種」，精確交節時刻 2027-
+ 06-06 05:25（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-06-06\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-06-06
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270621@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:節氣：夏至（22:10）
+DESCRIPTION:2027 年二十四節氣「夏至」，精確交節時刻 2027-
+ 06-21 22:10（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-06-21\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-06-21
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270707@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:節氣：小暑（15:37）
+DESCRIPTION:2027 年二十四節氣「小暑」，精確交節時刻 2027-
+ 07-07 15:37（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-07-07\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-07-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270723@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:節氣：大暑（09:04）
+DESCRIPTION:2027 年二十四節氣「大暑」，精確交節時刻 2027-
+ 07-23 09:04（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-07-23\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-07-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270808@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:節氣：立秋（01:26）
+DESCRIPTION:2027 年二十四節氣「立秋」，精確交節時刻 2027-
+ 08-08 01:26（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-08-08\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-08-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270823@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:節氣：處暑（16:14）
+DESCRIPTION:2027 年二十四節氣「處暑」，精確交節時刻 2027-
+ 08-23 16:14（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-08-23\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-08-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270908@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:節氣：白露（04:28）
+DESCRIPTION:2027 年二十四節氣「白露」，精確交節時刻 2027-
+ 09-08 04:28（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-09-08\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-09-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20270923@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:節氣：秋分（14:01）
+DESCRIPTION:2027 年二十四節氣「秋分」，精確交節時刻 2027-
+ 09-23 14:01（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-09-23\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-09-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20271008@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:節氣：寒露（20:17）
+DESCRIPTION:2027 年二十四節氣「寒露」，精確交節時刻 2027-
+ 10-08 20:17（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-10-08\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-10-08
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20271023@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:節氣：霜降（23:32）
+DESCRIPTION:2027 年二十四節氣「霜降」，精確交節時刻 2027-
+ 10-23 23:32（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-10-23\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-10-23
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20271107@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:節氣：立冬（23:38）
+DESCRIPTION:2027 年二十四節氣「立冬」，精確交節時刻 2027-
+ 11-07 23:38（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-11-07\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-11-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20271122@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:節氣：小雪（21:16）
+DESCRIPTION:2027 年二十四節氣「小雪」，精確交節時刻 2027-
+ 11-22 21:16（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-11-22\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-11-22
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20271207@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:節氣：大雪（16:37）
+DESCRIPTION:2027 年二十四節氣「大雪」，精確交節時刻 2027-
+ 12-07 16:37（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-12-07\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-12-07
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:huangli-tw-term-20271222@huangli.wristtale.com
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:節氣：冬至（10:42）
+DESCRIPTION:2027 年二十四節氣「冬至」，精確交節時刻 2027-
+ 12-22 10:42（港台／北京時間）。\n\n當日農民曆宜忌與吉
+ 時：https://huangli.wristtale.com/zh-hant/day/2027-12-22\n2027 二十
+ 四節氣總表：https://huangli.wristtale.com/zh-hant/solar-terms/2027\
+ n日曆訂閱管理：https://huangli.wristtale.com/zh-hant/subscribe
+URL:https://huangli.wristtale.com/zh-hant/day/2027-12-22
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
